@@ -1,0 +1,4 @@
+Aluno: Davi Bisewski
+PID do processo: 291
+Data: 19/03/2026
+Teste prático de interação com Kernel
